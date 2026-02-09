@@ -1,0 +1,7 @@
+{
+  "name": "Interstellar Word Player (星际单词播放器)",
+  "description": "A sci-fi themed, glassmorphic English word learning application that automatically fetches translations and pronunciations with customizable playback settings.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
